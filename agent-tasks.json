@@ -1,0 +1,322 @@
+{
+ "updated": "2026-12-28",
+ "site": "https://shaharmalul1214.github.io/family-tree-cohen-site/",
+ "intro_en": "Task list for a research assistant agent (with e-mail and web access) working for the Cohen family. Goals: (1) evidence for French nationality of Nelly Cohen's children (Nelly was born in Paris in 1957); (2) evidence that the family lived for decades in their public-housing (Amidar) flat in Ramla; (3) general family history. Every task lists the contact, a ready text, what to get from the family first, and what counts as success. Follow the rules section before acting.",
+ "rules_he": [
+  "לפני כל שליחה של מייל או טופס: להציג לבן המשפחה שנתן לך את המשימה את הנוסח הסופי ואת הנמען, ולקבל אישור.",
+  "לשלוח רק מתיבת המייל של המשפחה ולחתום בשם האמיתי של בן המשפחה המבקש. לא להתחזות לאף אחד אחר.",
+  "לא לכתוב מספרי זהות ולא לצרף צילומי תעודות, אלא אם בן המשפחה מסר אותם במיוחד לבקשה הזאת. לעולם לא לפרסם אותם.",
+  "השירותים הרשמיים של צרפת לרשומות אזרחיות הם בחינם. לא לשלם לאתרים מסחריים שגובים תשלום על תעודות.",
+  "באתר כל עובדה מסומנת: מתועד, סיפור משפחתי או השערה. במכתבים לכתוב רק עובדות מתועדות, או לציין במפורש “לפי המשפחה”.",
+  "לנהל יומן: מה נשלח, למי, מתי ואיזו תשובה התקבלה, ולשלוח לבן המשפחה סיכום עם המסמכים שהתקבלו.",
+  "פרטים שלא ודאו כאן מסומנים “לאמת לפני שליחה”. יש לבדוק אותם באתר הרשמי לפני השימוש."
+ ],
+ "key_facts_he": [
+  {
+   "who": "נלי כהן (Nelly COHEN)",
+   "facts": "נולדה ב-28.6.1957 בצרפת; לפי המשפחה בפריז, במונמארטר (רובע 18). בת נסים (Nissim / Nessim) כהן, יליד 1916, בן כליפה, ורחל, ילידת 1917 (שם הנעורים לא ידוע). עלתה לישראל באניה “דן” ב-20.7.1971 (תעודת עולה 52029, יעד רמלה). נפטרה באפריל 2026 בישראל ונקברה בבית העלמין החדש ברמלה."
+  },
+  {
+   "who": "אילן כהן (Ilan COHEN)",
+   "facts": "השם המקורי אליהו; ב-1967 נרשם “אלן” (Alain). נולד ב-17.2.1949 בתוניסיה. בן אברהם ופורטונה. עלה באניה “ת. הרצל” ב-14.8.1967 עם אמו ואחיו (תעודת עולה 14039, יעד נתניה, “נורדאו”). נפטר ב-18.2.2026 ונקבר ברמלה."
+  },
+  {
+   "who": "מימי, אחותה של נלי",
+   "facts": "Emma Maïha JAOUI, לבית COHEN. נולדה ב-11.3.1940 בטוניס ונפטרה ב-28.1.2021 בפריז, ברובע 19 (מספר אקט 117). בעלה Fraji François (Yaacov) JAOUI נולד ב-26.12.1934 בלה גולט ונפטר ב-5.10.2002 בפריז. הוא קבור בבית העלמין של אלפורוויל, בחלקה היהודית מספר 7. בתם יעל גאווי נולדה ב-1977 בישראל."
+  },
+  {
+   "who": "עוד בני משפחה",
+   "facts": "ויליאם, אחיה של נלי (נרשם “הי”, יליד 1950). אחיו ואחיותיו של אילן: ויליאם (1945), ג׳נט (נרשמה ג׳נין, 1948) ואיוון (1950, אולי אליאן שנפטרה צעירה). פורטונה, אמו של אילן, ילידת 1910."
+  },
+  {
+   "who": "הילדים של אילן ונלי",
+   "facts": "מירב, ניסים ואליאן. הם המבקשים המתאימים לרשומות של נלי ושל אילן (קרבה ראשונה וצאצאים ישירים)."
+  }
+ ],
+ "tasks": [
+  {
+   "id": "A1",
+   "priority": 1,
+   "area": "צרפת – דרכון",
+   "title": "להזמין את תעודת הלידה של נלי (copie intégrale) מהעירייה של הרובע ה-18 בפריז",
+   "why": "זה המסמך הבסיסי לתיק האזרחות הצרפתית. מופיעים בו גם שמות ההורים וגילם, ולפעמים הערות בשוליים.",
+   "steps": [
+    "לקבל מבן המשפחה את פרטי המבקש: אחד מילדיה של נלי.",
+    "לשלוח את הבקשה בטופס הפנייה המקוון של עיריית הרובע ה-18, או במכתב. אם לבן המשפחה יש FranceConnect, אפשר להגיש גם בשירות הרשמי R1406.",
+    "אם העירייה עונה שאין רשומה, כנראה הלידה הייתה בבית חולים ברובע אחר. לבקש מבן המשפחה את תמצית הרישום של נלי, שבה מופיע יישוב הלידה, ולשלוח לרובע הנכון."
+   ],
+   "contact": {
+    "web_form": "https://sollicitations.paris.fr/ticketing/jsp/site/Portal.jsp?page=ticket&arr=18",
+    "service_public_online": "https://www.service-public.gouv.fr/particuliers/vosdroits/R1406",
+    "postal": "Mairie du 18e arrondissement, Service de l’état civil, 1 place Jules-Joffrin, 75018 Paris (לאמת לפני שליחה)",
+    "phone": "+33 1 53 41 18 18",
+    "rules": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1427"
+   },
+   "need_from_family": [
+    "שם מלא, תאריך ומקום לידה וכתובת של המבקש (ילד של נלי)",
+    "צילום תעודה מזהה של המבקש",
+    "שם הנעורים של רחל, אם ידוע"
+   ],
+   "template": {
+    "language": "fr",
+    "body": "Objet : Demande de copie intégrale d’acte de naissance\n\nMadame, Monsieur,\n\nJe soussigné(e) [NOM Prénom du demandeur], né(e) le [date] à [lieu], demeurant [adresse complète], enfant de Mme Nelly COHEN, décédée en avril 2026 en Israël, vous prie de bien vouloir me délivrer une copie intégrale de l’acte de naissance de ma mère :\n– Nom : COHEN\n– Prénom(s) : Nelly\n– Date de naissance : 28/06/1957\n– Lieu de naissance : Paris 18e arrondissement\n– Père : Nissim (Nessim) COHEN, né en 1916\n– Mère : Rachel [nom de jeune fille], née en 1917\n\nJe suis son descendant direct. Vous trouverez ci-joint la copie de ma pièce d’identité. Si l’acte n’est pas détenu par votre mairie, je vous remercie de bien vouloir me l’indiquer.\n\nVeuillez agréer, Madame, Monsieur, l’expression de mes salutations distinguées.\n[Nom, signature]"
+   },
+   "success": "קיבלנו copie intégrale, או תשובה בכתב שהרשומה לא נמצאת ברובע ה-18.",
+   "status": "open"
+  },
+  {
+   "id": "A2",
+   "priority": 1,
+   "area": "צרפת – דרכון",
+   "title": "להזמין את תעודת הפטירה של מימי מהעירייה של הרובע ה-19 בפריז",
+   "why": "כל אחד רשאי לבקש, בחינם. בתעודה מופיעים שמות ההורים של מימי כפי שנרשמו בצרפת, כולל שם הנעורים של רחל, שחסר לבקשה A1.",
+   "steps": [
+    "לשלוח את הבקשה בשירות המקוון הרשמי להזמנת תעודת פטירה, או במכתב לעירייה של הרובע ה-19."
+   ],
+   "contact": {
+    "rules": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1444",
+    "postal": "Mairie du 19e arrondissement, Service de l’état civil, 5-7 place Armand-Carrel, 75019 Paris (לאמת לפני שליחה)"
+   },
+   "need_from_family": [
+    "שם וכתובת למשלוח"
+   ],
+   "template": {
+    "language": "fr",
+    "body": "Objet : Demande de copie intégrale d’acte de décès\n\nMadame, Monsieur,\n\nJe vous prie de bien vouloir me délivrer une copie intégrale de l’acte de décès de :\n– Nom : JAOUI (née COHEN)\n– Prénom(s) : Emma Maiha\n– Date du décès : 28/01/2021\n– Lieu du décès : Paris 19e arrondissement (acte n° 117)\n– Date et lieu de naissance : 11/03/1940 à Tunis (Tunisie)\n\nMerci d’adresser le document à : [adresse postale ou courriel].\n\nVeuillez agréer, Madame, Monsieur, l’expression de mes salutations distinguées.\n[Nom]"
+   },
+   "success": "קיבלנו את התעודה. לרשום: שמות ההורים, שם הנעורים של רחל ופרטי בן הזוג.",
+   "status": "open"
+  },
+  {
+   "id": "A3",
+   "priority": 1,
+   "area": "צרפת – דרכון",
+   "title": "לבדוק אם יש תעודת לידה צרפתית של מימי (טוניס, 1940) בשירות המרכזי לרשומות אזרחיות בנאנט (SCEC)",
+   "why": "השירות בנאנט מחזיק רק רשומות של אזרחים צרפתים שנולדו מחוץ לצרפת. אם יש רשומה של מימי, המשפחה הייתה רשומה כצרפתית כבר ב-1940, וזו ראיה חזקה שנסים היה צרפתי כשנלי נולדה. זו הבדיקה המכרעת.",
+   "steps": [
+    "שלב 1: לבקש extrait sans filiation (תמצית בלי שמות ההורים). כל אחד רשאי, וכבר היא תראה אם הרשומה קיימת.",
+    "שלב 2: copie intégrale. יעל גאווי, בתה של מימי, רשאית תמיד. האחיינים רשאים כי עברו יותר מ-75 שנה מתאריך המסמך.",
+    "לבקש תשובה בכתב גם אם אין רשומה."
+   ],
+   "contact": {
+    "online": "https://www.service-public.gouv.fr/particuliers/vosdroits/R1405",
+    "postal": "Service central d’état civil, 11 rue de la Maison Blanche, 44941 Nantes Cedex 09",
+    "info": "https://etat-civil.diplomatie.gouv.fr/rece-informationusager-ui/",
+    "rules": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1427"
+   },
+   "need_from_family": [
+    "שם וכתובת של המבקש",
+    "לשלב 2: הסכמה של יעל או פרטי אחד האחיינים"
+   ],
+   "template": {
+    "language": "fr",
+    "body": "Objet : Demande d’acte de naissance (extrait sans filiation, ou copie intégrale)\n\nMadame, Monsieur,\n\nJe vous prie de bien vouloir me délivrer [un extrait d’acte de naissance sans filiation / une copie intégrale] de l’acte de naissance de :\n– Nom : COHEN (épouse JAOUI)\n– Prénom(s) : Emma Maïha\n– Date et lieu de naissance : 11/03/1940 à Tunis (Tunisie)\n– Père : Nissim (Nessim) COHEN – Mère : Rachel [nom de jeune fille]\n– Décédée le 28/01/2021 à Paris 19e\n\n[Pour une copie intégrale : je suis sa fille / son fils (copie de ma pièce d’identité jointe) — ou, pour un neveu / une nièce : l’acte date de plus de 75 ans.]\nSi aucun acte n’est détenu par votre service, je vous remercie de bien vouloir me le faire savoir par écrit.\n\nVeuillez agréer, Madame, Monsieur, l’expression de mes salutations distinguées.\n[Nom, adresse, signature]"
+   },
+   "success": "התקבלה תמצית או העתק, ואז זו ראיה לאזרחות צרפתית; או תשובה בכתב שאין רשומה.",
+   "status": "open"
+  },
+  {
+   "id": "A4",
+   "priority": 1,
+   "area": "צרפת – דרכון",
+   "title": "לחפש צו התאזרחות של נסים כהן בעיתון הרשמי של צרפת (Journal officiel), 1923–1957",
+   "why": "נסים נולד ב-1916, כנראה בתוניסיה. אם התאזרח בצרפת לפני 1957, נלי צרפתייה מלידה. רבים מיהודי תוניסיה התאזרחו לפי חוקי מורינו מ-1923.",
+   "steps": [
+    "לחפש בטקסט המלא של Journal officiel (Lois et décrets) ב-Gallica, ובארכיון ה-JORF ב-Legifrance לשנים שיש בו.",
+    "מחרוזות חיפוש: “COHEN (Nessim)”, “COHEN (Nissim)”, “Nessim COHEN”, יחד עם Tunis ו-1916. לבדוק גם את רחל, ילידת 1917.",
+    "לכל ממצא לרשום תאריך גיליון, עמוד ומספר צו, ולשמור קישור או צילום עמוד."
+   ],
+   "contact": {
+    "gallica": "https://gallica.bnf.fr/",
+    "legifrance": "https://www.legifrance.gouv.fr/"
+   },
+   "need_from_family": [],
+   "template": null,
+   "success": "נמצא צו עם פרטים תואמים (שם, שנת לידה 1916, תוניסיה), או רשימה של מה שנבדק.",
+   "status": "open"
+  },
+  {
+   "id": "A5",
+   "priority": 2,
+   "area": "צרפת",
+   "title": "לאמת שמימי קבורה בבית העלמין של אלפורוויל, ליד בעלה",
+   "why": "קברו של בעלה נמצא שם, בחלקה היהודית מספר 7, אבל הסקר של החלקה נעשה לפני 2021.",
+   "steps": [
+    "לשלוח מייל לכתובת הכללית של העירייה, או לטלפן לשומר בית העלמין בימים ב'–ו', 8:00–12:00 ו-14:00–17:00."
+   ],
+   "contact": {
+    "email": "courrier@mairie-alfortville.fr",
+    "phone_cemetery": "+33 1 58 73 28 69",
+    "address": "Cimetière d’Alfortville, 180 rue Étienne-Dolet, 94140 Alfortville",
+    "page": "https://www.alfortville.fr/funeraire-cimetiere"
+   },
+   "need_from_family": [
+    "שם השולח וקרבה (אחיין או אחיינית)"
+   ],
+   "template": {
+    "language": "fr",
+    "body": "Objet : Recherche de sépulture – Mme Emma Maïha JAOUI (née COHEN), décédée le 28/01/2021\n\nMadame, Monsieur,\n\nJe recherche le lieu d’inhumation de Mme Emma Maïha JAOUI (née COHEN), née le 11/03/1940 à Tunis et décédée le 28 janvier 2021 à Paris 19e. Son époux, M. François Yaacov JAOUI (1934–2002), est inhumé au cimetière d’Alfortville, division israélite n° 7.\nPourriez-vous m’indiquer si Mme JAOUI est inhumée au cimetière d’Alfortville et, le cas échéant, l’emplacement de la sépulture ?\nJe suis [son neveu / sa nièce].\n\nAvec mes remerciements,\n[Nom]"
+   },
+   "success": "קיבלנו מיקום קבר ותאריך קבורה, או תשובה שהיא לא קבורה שם.",
+   "status": "open"
+  },
+  {
+   "id": "A6",
+   "priority": 2,
+   "area": "צרפת – דרכון",
+   "title": "למצוא 2–3 עורכי דין בישראל שמתמחים באזרחות צרפתית (CNF)",
+   "why": "יש שאלות משפטיות לבירור: כלל 50 השנה, וההשפעה של העלייה הראשונה של ההורים בשנות ה-50 על האזרחות הצרפתית של נסים.",
+   "steps": [
+    "להכין רשימה עם שם, ניסיון, טלפון, מייל ומחיר ייעוץ ראשוני, אם מפורסם.",
+    "לא לפנות ולא להתחייב בלי אישור."
+   ],
+   "contact": {},
+   "need_from_family": [],
+   "template": null,
+   "success": "רשימה מסודרת נשלחה לבן המשפחה.",
+   "status": "open"
+  },
+  {
+   "id": "B1",
+   "priority": 2,
+   "area": "ישראל – ארכיונים",
+   "title": "לשלוח בקשת איתור מידע משפחתי לארכיון הציוני המרכזי",
+   "why": "תיקי העלייה של הסוכנות היהודית יכולים לכלול את הדרכונים שהוצגו בשליחות העלייה, ואז אפשר לראות אם נסים היה צרפתי.",
+   "steps": [
+    "להגיש בטופס או בפנייה בכתב בשירות איתור מידע משפחתי, לפי ההוראות באתר."
+   ],
+   "contact": {
+    "page": "https://www.zionistarchives.org.il/he/archives-services/family-research"
+   },
+   "need_from_family": [
+    "שם המבקש, קרבה ופרטי קשר"
+   ],
+   "template": {
+    "language": "he",
+    "body": "הנדון: בקשה לאיתור מידע משפחתי – שתי משפחות כהן שעלו ב-1967 וב-1971\n\nשלום רב,\nאני מבקש/ת לאתר רישומי עלייה ותיקים אישיים של שתי משפחות:\n1. כהן פורטונה (ילידת 1910, תוניסיה) עם ילדיה ויליאם (1945), ג׳נין (1948), אלן (1949) ואיוון (1950). הגיעו באניה “ת. הרצל” ב-14.8.1967, תעודת עולה 14039, יעד נתניה (“נורדאו”).\n2. כהן נסים (יליד 1916, בן כליפה, צרפת), רחל (1917), הי (1950) ונלי (1957). הגיעו באניה “דן” ב-20.7.1971, תעודת עולה 52029, יעד רמלה. לפי המשפחה ההורים עלו כבר בשנות ה-50 וחזרו לצרפת.\nאני מבקש/ת במיוחד מסמכים שהוצגו בשליחות העלייה, כמו דרכונים, תעודות זהות ותעודות אזרחות, ואת ארץ האזרחות שנרשמה.\nתודה רבה,\n[שם, קרבה, טלפון, דוא״ל]"
+   },
+   "success": "התקבלה תשובה: יש או אין תיק, ואיך מזמינים העתק.",
+   "status": "open"
+  },
+  {
+   "id": "B2",
+   "priority": 2,
+   "area": "ישראל – ארכיונים",
+   "title": "לפנות לארכיון המדינה: תיקי עולים לפי מספר תעודת עולה, ורשימות עולים 1975–1977",
+   "why": "מספרי תעודות העולה (14039, 52029) עשויים להוביל לתיקים אישיים. עליית משפחת ז׳אווי (מימי) הייתה כנראה בשנים 1975–1977, שלא נכללות באוסף המקוון.",
+   "steps": [
+    "לאתר באתר ארכיון המדינה את כתובת הפניות או שירות המחקר (לאמת), ולשלוח את הנוסח."
+   ],
+   "contact": {
+    "site": "https://www.archives.gov.il/",
+    "online_lists": "https://journaliststudio.google.com/pinpoint/search?collection=585158a3cc8e02af"
+   },
+   "need_from_family": [
+    "שם המבקש ופרטי קשר"
+   ],
+   "template": {
+    "language": "he",
+    "body": "הנדון: שאלה על תיקי עולים ורשימות עולים 1967–1977\n\nשלום רב,\nברשימות העולים המקוונות של ארכיון המדינה מצאנו את משפחתנו:\n– רשימת עולים אוגוסט–אוקטובר 1967 (גל-15507-2), עמוד 11: כהן פורטונה ובני משפחתה, האניה “ת. הרצל”, 14.8.1967, תעודת עולה 14039.\n– רשימת עולים יולי 1971 (גל-15510-1), עמוד 19: כהן נסים ובני משפחתו, האניה “דן”, 20.7.1971, תעודת עולה 52029.\n1) האם קיימים בארכיון תיקים אישיים או טופסי עלייה לפי מספרי תעודות העולה האלה, ואיך מזמינים העתקים?\n2) האם יש רשימות עולים מהשנים 1975–1977, שלא נכללו באוסף המקוון? אנחנו מחפשים את משפחת ז׳אווי (Jaoui): פרנסואה, מאימה (Emma Maïha) והילדים ז׳אן-פול, אריק ורוני.\nתודה רבה,\n[שם, טלפון, דוא״ל]"
+   },
+   "success": "התקבלה תשובה עם מה שקיים ואיך מזמינים.",
+   "status": "open"
+  },
+  {
+   "id": "B3",
+   "priority": 2,
+   "area": "ישראל",
+   "title": "לחפש רשומות קבורה של בני המשפחה במאגרים מקוונים",
+   "why": "תאריכי פטירה ומקומות קבורה של ההורים והסבים חסרים. רשומת הקבורה של נלי תבדוק את תאריך הקבורה, 18.4.2026, שחל ביום שבת.",
+   "steps": [
+    "לחפש את: נלי כהן (נפטרה באפריל 2026, רמלה); נסים כהן (יליד 1916); רחל כהן (ילידת 1917); פורטונה כהן (ילידת 1910); ויליאם כהן (יליד 1945); איוון או אליאן כהן (ילידת 1950, נפטרה צעירה); Emma Maïha Jaoui (1940–2021).",
+    "מאגרים לבדוק: מאגרי חברה קדישא ובתי עלמין בישראל (רמלה, לוד, נתניה), BillionGraves, Find a Grave, ו-MyHeritage או Geni אם יש גישה."
+   ],
+   "contact": {
+    "billiongraves": "https://billiongraves.com/",
+    "jowbr": "https://www.jewishgen.org/databases/cemetery/"
+   },
+   "need_from_family": [],
+   "template": null,
+   "success": "לכל אדם: בית עלמין, חלקה, תאריכים וקישור, או “לא נמצא” עם רשימת המאגרים שנבדקו.",
+   "status": "open"
+  },
+  {
+   "id": "C1",
+   "priority": 2,
+   "area": "דירת עמידר",
+   "title": "לבקש מעמידר את תיק הדייר של הדירה ברחוב אברהם שפירא ברמלה",
+   "why": "זו ההוכחה החזקה ביותר למגורים ארוכים בדירה. המשפחה של נלי נשלחה לרמלה ב-1971, ואולי הדירה הוקצתה קודם להוריה.",
+   "steps": [
+    "לקבל מבן המשפחה את הכתובת המלאה ואת המסמכים הנדרשים.",
+    "להגיש דרך עמוד הטפסים או הפניות הרשמי של עמידר."
+   ],
+   "contact": {
+    "forms": "https://www.amidar.co.il/wps/portal/amidar/general/forms"
+   },
+   "need_from_family": [
+    "כתובת מלאה, שמות ומספרי זהות של ההורים והילדים (רק מבן המשפחה)",
+    "תעודות פטירה",
+    "מסמך קרבה"
+   ],
+   "template": {
+    "language": "he",
+    "body": "בקשה להעתק תיק הדייר: חוזה השכירות המקורי וכל חוזה מאוחר יותר; מועד תחילת השכירות ושמות כל השוכרים מאז ההקצאה הראשונה, כולל אם הדירה הוקצתה בעבר להורים של נלי, נסים ורחל כהן, שעלו ב-20.7.1971 ונשלחו לרמלה; רשימת בני הבית; היסטוריית תשלומים."
+   },
+   "success": "התקבל תיק הדייר או מועד למסירתו.",
+   "status": "open"
+  },
+  {
+   "id": "C2",
+   "priority": 3,
+   "area": "דירת עמידר",
+   "title": "לבקש מעיריית רמלה היסטוריית ארנונה לדירה",
+   "why": "רישומי ארנונה מוכיחים מגורים ותשלום לאורך השנים.",
+   "steps": [
+    "לאתר את טופס הפנייה של מחלקת הגבייה בעיריית רמלה (לאמת), ולבקש היסטוריית משלמים מהשנה המוקדמת ביותר."
+   ],
+   "contact": {
+    "site": "https://www.ramla.muni.il/"
+   },
+   "need_from_family": [
+    "כתובת מלאה ופרטי המשלם (רק מבן המשפחה)"
+   ],
+   "template": null,
+   "success": "התקבלה היסטוריית ארנונה.",
+   "status": "open"
+  },
+  {
+   "id": "D1",
+   "priority": 3,
+   "area": "קרובי משפחה",
+   "title": "לשלוח לקרובים את ההודעות המוכנות, כשהמשפחה מוסרת פרטי קשר",
+   "why": "יעל גאווי (בתה של מימי), ילדיה של מימי בצרפת, ויליאם (אחיה של נלי) והאחים של אילן יודעים פרטים חסרים: עיר הלידה המדויקת של נלי, שם הנעורים של רחל, העלייה הראשונה בשנות ה-50 ומסמכים צרפתיים.",
+   "steps": [
+    "לבקש מבן המשפחה פרטי קשר ואישור לכל פנייה. לשאול: מסמכים צרפתיים של נסים ורחל (livret de famille, תעודת זהות, דרכון), שם הנעורים של רחל, באיזה בית חולים נולדה נלי, ומתי עלתה משפחת ז׳אווי."
+   ],
+   "contact": {},
+   "need_from_family": [
+    "פרטי קשר ואישור לכל קרוב"
+   ],
+   "template": null,
+   "success": "התקבלו תשובות או מסמכים, ונרשמו.",
+   "status": "open"
+  },
+  {
+   "id": "D2",
+   "priority": 3,
+   "area": "היסטוריה",
+   "title": "לחפש את המוסך של אברהם כהן בטוניס במדריכי עסקים תוניסאיים",
+   "why": "לפי המשפחה היה להורים של אילן מוסך גדול בטוניס. מדריך עסקים יכול לתת שם וכתובת.",
+   "steps": [
+    "לחפש ב-Gallica מדריכים כמו Annuaire tunisien או Indicateur tunisien משנות ה-50 וה-60, תחת Garages ו-COHEN."
+   ],
+   "contact": {
+    "gallica": "https://gallica.bnf.fr/"
+   },
+   "need_from_family": [],
+   "template": null,
+   "success": "נמצאו שם וכתובת של המוסך, או רשימה של מה שנבדק.",
+   "status": "open"
+  }
+ ]
+}
